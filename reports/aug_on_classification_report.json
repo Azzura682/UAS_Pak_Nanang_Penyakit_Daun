@@ -1,0 +1,50 @@
+{
+  "accuracy": 0.8641304347826086,
+  "macro_f1": 0.444668458781362,
+  "augmentation": "on",
+  "class_names": [
+    "Bacterial Blight",
+    "Blast",
+    "Brown Spot",
+    "Leaf Smut"
+  ],
+  "report": {
+    "Bacterial Blight": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "Blast": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "Brown Spot": {
+      "precision": 0.9481481481481482,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.9175627240143369,
+      "support": 144.0
+    },
+    "Leaf Smut": {
+      "precision": 0.96875,
+      "recall": 0.775,
+      "f1-score": 0.8611111111111112,
+      "support": 40.0
+    },
+    "accuracy": 0.8641304347826086,
+    "macro avg": {
+      "precision": 0.47922453703703705,
+      "recall": 0.4159722222222222,
+      "f1-score": 0.444668458781362,
+      "support": 184.0
+    },
+    "weighted avg": {
+      "precision": 0.9526268115942029,
+      "recall": 0.8641304347826086,
+      "f1-score": 0.9052906342527661,
+      "support": 184.0
+    }
+  }
+}

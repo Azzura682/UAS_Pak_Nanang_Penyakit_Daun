@@ -1,0 +1,59 @@
+P03 RICE LEAF CARE — PANDUAN UPLOAD KE GITHUB
+
+ISI PAKET
+1. P03_01_Source_Code_F1.zip
+   Source code, laporan evaluasi yang tersedia, database, README, dan fitur tampilan F1-score.
+2. P03_02_Model_Terlatih.zip
+   Model MobileNetV2 hasil training yang sudah ada.
+3. P03_03_Dataset_Bacterial_Blight.zip
+4. P03_04_Dataset_Blast.zip
+5. P03_05_Dataset_Brown_Spot.zip
+6. P03_06_Dataset_Leaf_Smut.zip
+
+CARA MENYATUKAN
+1. Unduh keenam ZIP.
+2. Buat satu folder kosong, misalnya P03_Rice_Leaf_Care.
+3. Ekstrak keenam ZIP ke folder yang sama. Jika Windows bertanya apakah folder p03
+   ingin digabungkan, pilih gabungkan/merge. Jangan ekstrak ke folder yang berbeda.
+4. Setelah selesai, buka folder P03_Rice_Leaf_Care\p03.
+5. Pastikan di dalamnya ada app.py, train.py, roles, models, dataset, reports,
+   database, requirements.txt, dan show_metrics.py.
+
+UPLOAD KE GITHUB
+Disarankan memakai GitHub Desktop atau Git melalui terminal, bukan mengunggah
+keenam ZIP sebagai file ZIP ke repository. Yang perlu diunggah adalah ISI folder
+p03 setelah semua paket diekstrak.
+- Buat repository baru di GitHub.
+- Inisialisasi folder p03 sebagai repository lokal (GitHub Desktop atau git init).
+- Commit seluruh file, lalu push ke repository GitHub.
+- Pastikan tidak mengunggah folder .git lama, dataset_raw, __pycache__, atau .venv.
+  Folder .git lama dan dataset_raw sengaja tidak disertakan karena ukurannya besar
+  dan bukan bagian yang diperlukan untuk menjalankan versi proyek ini.
+
+PERHATIAN UKURAN GITHUB
+- Seluruh file dalam paket dibuat agar tiap ZIP di bawah 25 MB untuk memudahkan
+  pengunggahan melalui browser.
+- File model .keras sekitar 21,8 MB; masih di bawah batas 25 MB per file pada
+  unggahan browser GitHub dan di bawah batas 100 MB per file Git.
+- Dataset dipisah per kelas. Periksa lisensi/ketentuan dataset Kaggle sebelum
+  mempublikasikan gambar dataset ke repository publik. Jika lisensinya tidak
+  mengizinkan redistribusi, jangan unggah folder dataset; cantumkan tautan sumber
+  dan instruksi pengunduhan di README.
+
+MENJALANKAN PROYEK
+Dari folder p03:
+  py -m venv .venv
+  .venv\Scripts\activate
+  python -m pip install --upgrade pip
+  pip install -r requirements.txt
+  streamlit run app.py
+
+MENAMPILKAN F1-SCORE DARI LAPORAN YANG SUDAH ADA
+  python show_metrics.py
+
+CATATAN
+- Fitur F1-score di aplikasi membaca laporan evaluasi yang tersimpan; tidak
+  menjalankan training ulang.
+- Jangan jalankan python run.py --retrain jika ingin mempertahankan model lama.
+- Laporan evaluasi lama menggunakan validation set, bukan test set independen.
+  Metrik yang ditampilkan adalah hasil yang tersimpan, bukan evaluasi baru.
